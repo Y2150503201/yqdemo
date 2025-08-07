@@ -1,28 +1,41 @@
+<!--
+ * 程序主入口
+ *
+ * @Author: ShanZhu
+ * @Date: 2023-11-23
+-->
 <template>
   <div id="app">
-    <img alt="Vue logo" src="./assets/logo.png">
-    <HelloWorld msg="Welcome to Your Vue.js App"/>
+    <router-view/>
   </div>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
-
 export default {
   name: 'App',
-  components: {
-    HelloWorld
+  created() {
+    // var token = this.$cookies.get("rb_token");
+    // var role = this.$cookies.get("rb_role");
+    // if(token == null || token == "" || role == null || role == null) {
+    //   this.$router.push({path: '/' }) //跳转到首页
+    // }
   }
 }
 </script>
 
 <style>
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
 #app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
-  margin-top: 60px;
+  font-family: "Microsoft YaHei", "Helvetica", "Tahoma", "Geneva", "Arial", sans-serif;
+  background-color: #eee;
 }
 </style>
